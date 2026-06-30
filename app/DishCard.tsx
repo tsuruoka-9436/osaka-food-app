@@ -23,10 +23,11 @@ export default function DishCard({
         padding: "16px",
         marginBottom: "8px",
         cursor: "pointer",
-         backgroundColor: isSpicy ? "#fdf3ec" : "#fff",
+        backgroundColor: isSpicy ? "#fdf3ec" : "#fff",
       }}
       onClick={() => setIsOpen(!isOpen)}
     >
+      
       <div style={{ fontSize: "20px", fontWeight: "bold" }}>{name}</div>
 
       {isSpicy && (
@@ -48,7 +49,6 @@ export default function DishCard({
         {good ? "💖" : "❤️"}
       </button>
 
-     
       <div style={{ fontSize: "20px", fontWeight: "bold" }}>
         税込み目安：¥ {TaxIncluded(priceNumber)}
       </div>
